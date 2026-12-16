@@ -2,7 +2,7 @@
 
 Automated release metadata for Link Peeler desktop builds.
 
-Current desktop version: `2026.1209.321`
+Current desktop version: `2026.1216.703`
 
 This branch keeps the latest manifests, checksums, and desktop binaries.
 
