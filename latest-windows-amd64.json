@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
   "channel": "stable",
-  "release_sequence": 2026001221000810,
-  "version": "2026.1221.810",
+  "release_sequence": 2026001222000500,
+  "version": "2026.1222.500",
   "os": "windows",
   "arch": "amd64",
   "artifact_name": "linkpeeler-windows-amd64.zip",
   "artifact_format": "zip",
-  "url": "https://raw.githubusercontent.com/lpg-it/link-peeler-downloads/main/releases/2026.1221.810/linkpeeler-windows-amd64.zip",
-  "sha256": "68fb09f45f4b0634f2ede61260f8939ede974f482c33fc853cac2f291e283a4b",
-  "size_bytes": 10456650,
-  "published_at": "2026-12-21T08:10:38Z",
-  "notes": "Automated release 2026.1221.810",
+  "url": "https://raw.githubusercontent.com/lpg-it/link-peeler-downloads/main/releases/2026.1222.500/linkpeeler-windows-amd64.zip",
+  "sha256": "17914e0da1d5beb1760c6b563cb35aafce792884b3986523670562850f46d251",
+  "size_bytes": 10474540,
+  "published_at": "2026-12-22T05:00:09Z",
+  "notes": "Automated release 2026.1222.500",
   "key_id": "ed25519-a032ca6877fff672dd32d5599fca79ff",
-  "signature": "yk/KlGhVxPUxMPNJNDNpMXx1wLvhRFcX82Crx30CzvUACKfBITiltmlccCSLUQsuRBJSxGki3IaJ37llVeSdAQ=="
+  "signature": "rE33YRFA9la8rcukacdN0o0xsLFpIz65E6NOqAAucguWxPV47z3dJsVSlY3LVBjb+esKPLIb7DsBC2G2ykWTAA=="
 }
