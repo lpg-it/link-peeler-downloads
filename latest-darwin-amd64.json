@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
   "channel": "stable",
-  "release_sequence": 2026001223000825,
-  "version": "2026.1223.825",
+  "release_sequence": 2026001223000923,
+  "version": "2026.1223.923",
   "os": "darwin",
   "arch": "amd64",
   "artifact_name": "linkpeeler-darwin-amd64.zip",
   "artifact_format": "zip",
-  "url": "https://raw.githubusercontent.com/lpg-it/link-peeler-downloads/main/releases/2026.1223.825/linkpeeler-darwin-amd64.zip",
-  "sha256": "fedfc4d6bb7376db113fda871a23cb09ad3cbf9b914de8ffd7e524d21b980ad2",
-  "size_bytes": 10485660,
-  "published_at": "2026-12-23T08:25:31Z",
-  "notes": "Automated release 2026.1223.825",
+  "url": "https://raw.githubusercontent.com/lpg-it/link-peeler-downloads/main/releases/2026.1223.923/linkpeeler-darwin-amd64.zip",
+  "sha256": "2a435235b45a353136873cd025f98cbfc27a782b4fc76e7199d3d67ad226ab08",
+  "size_bytes": 10450552,
+  "published_at": "2026-12-23T09:23:01Z",
+  "notes": "Automated release 2026.1223.923",
   "key_id": "ed25519-a032ca6877fff672dd32d5599fca79ff",
-  "signature": "w2EpeAjthmj2zHFFOrpnumWw/JsocBksPdAgBjbpBLCVOYkF4pnKfyoK2iL8bcQpILaPkBhox88lYqiTsCzMAg=="
+  "signature": "EEvVrD8LYIhs1yJpLc8/JKy/YgTS9/dvdFxW+ifUnHHfhSln2kE1zlTMtj/lV4z6bpcFWVXXVSKlOZb6kJ5MDQ=="
 }
